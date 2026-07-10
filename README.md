@@ -2,7 +2,6 @@
 
 A full-stack enterprise application inspired by **Salesforce Data Cloud** and **Salesforce Marketing Cloud**.
 
-This is **not** a mockup. Every feature is backed by a complete end-to-end pipeline:
 
 **Customer Data Generation → Data Processing → Identity Resolution → Unified Golden Profiles → Customer Segmentation → ML Predictions → Personalized Email Campaigns → Analytics**
 
